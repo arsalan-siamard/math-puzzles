@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>هشت وزیر | اتاق معما</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="nav.js" defer></script>
+  <script src="game.js" defer></script>
+  <script src="queens.js" defer></script>
+</head>
+<body class="theme-queens">
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="index.html"><span aria-hidden="true">✦</span> اتاق معما</a>
+      <nav data-menu aria-label="انتخاب بازی"></nav>
+    </div>
+  </header>
+  <main>
+    <div class="intro">
+      <h1>هشت وزیر</h1>
+      <p>وزیرها را طوری بچین که هیچ دو وزیری همدیگر را تهدید نکنند.</p>
+    </div>
+    <div class="game-layout">
+      <section class="arena" aria-label="صفحهٔ بازی">
+        <div class="stage">
+          <div id="board" class="queen-board" dir="ltr"></div>
+        </div>
+        <p id="status" class="status" role="status"></p>
+      </section>
+      <aside class="panel" aria-label="وضعیت و راهنمای بازی">
+        <div class="scores">
+          <div><strong id="moves">۰</strong><span>حرکت</span></div>
+          <div><strong id="measure"></strong><span>وزیر روی صفحه</span></div>
+        </div>
+        <div class="panel-body">
+          <label class="setting" for="size">اندازهٔ صفحه
+            <select id="size">
+              <option value="4">۴ × ۴</option>
+              <option value="6">۶ × ۶</option>
+              <option value="8" selected>۸ × ۸</option>
+            </select>
+          </label>
+          <h2>روش بازی</h2>
+          <p>با زدن هر خانه، یک وزیر بگذار یا وزیر آن را بردار. دو وزیر در یک سطر، ستون یا قطر به هم حمله می‌کنند.</p>
+          <details>
+            <summary>یک سرنخ</summary>
+            <p>از صفحهٔ ۴×۴ شروع کن. به‌محض دیدن دو وزیر قرمز، یکی را به سطر یا ستون دیگری ببر.</p>
+          </details>
+          <div class="controls">
+            <button type="button" id="restart">شروع دوباره</button>
+            <button type="button" id="undo">برگشت</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

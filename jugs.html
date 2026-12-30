@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>پارچ‌های آب | اتاق معما</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="nav.js" defer></script>
+  <script src="game.js" defer></script>
+  <script src="jugs.js" defer></script>
+</head>
+<body class="theme-jugs">
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="index.html"><span aria-hidden="true">✦</span> اتاق معما</a>
+      <nav data-menu aria-label="انتخاب بازی"></nav>
+    </div>
+  </header>
+  <main>
+    <div class="intro">
+      <h1>پارچ‌های آب</h1>
+      <p>با پارچ‌های ۵ و ۳ لیتری، درست ۴ لیتر آب در پارچ بزرگ بساز.</p>
+    </div>
+    <div class="game-layout">
+      <section class="arena" aria-label="صفحهٔ بازی">
+        <div class="stage">
+          <div class="jug-board">
+            <div class="jug-pair" dir="ltr">
+              <div class="jug-column">
+                <div class="tank"><div id="large-water" class="water"></div><strong id="large-level"></strong></div>
+                <span>پارچ ۵ لیتری</span>
+                <button type="button" class="jug-action" data-action="fillLarge">پر کردن ۵ لیتری</button>
+                <button type="button" class="jug-action" data-action="emptyLarge">خالی کردن ۵ لیتری</button>
+              </div>
+              <div class="jug-column">
+                <div class="tank small-tank"><div id="small-water" class="water"></div><strong id="small-level"></strong></div>
+                <span>پارچ ۳ لیتری</span>
+                <button type="button" class="jug-action" data-action="fillSmall">پر کردن ۳ لیتری</button>
+                <button type="button" class="jug-action" data-action="emptySmall">خالی کردن ۳ لیتری</button>
+              </div>
+            </div>
+            <div class="pour-actions">
+              <button type="button" class="jug-action" data-action="pourSmall">ریختن از ۵ به ۳</button>
+              <button type="button" class="jug-action" data-action="pourLarge">ریختن از ۳ به ۵</button>
+            </div>
+          </div>
+        </div>
+        <p id="status" class="status" role="status"></p>
+      </section>
+      <aside class="panel" aria-label="وضعیت و راهنمای بازی">
+        <div class="scores">
+          <div><strong id="moves">۰</strong><span>حرکت</span></div>
+          <div><strong id="measure"></strong><span>لیتر در پارچ بزرگ</span></div>
+        </div>
+        <div class="panel-body">
+          <h2>روش بازی</h2>
+          <p>می‌توانی هر پارچ را پر یا خالی کنی. وقتی آب را می‌ریزی، ریختن تا پر شدن مقصد یا خالی شدن مبدأ ادامه دارد.</p>
+          <details>
+            <summary>یک سرنخ</summary>
+            <p>پارچ ۳ لیتری را از پارچ ۵ لیتری پر کن. چند لیتر در پارچ بزرگ باقی می‌ماند؟</p>
+          </details>
+          <div class="controls">
+            <button type="button" id="restart">شروع دوباره</button>
+            <button type="button" id="undo">برگشت</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

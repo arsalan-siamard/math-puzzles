@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>خاموشی چراغ‌ها | اتاق معما</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="nav.js" defer></script>
+  <script src="game.js" defer></script>
+  <script src="lights.js" defer></script>
+</head>
+<body class="theme-lights">
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="index.html"><span aria-hidden="true">✦</span> اتاق معما</a>
+      <nav data-menu aria-label="انتخاب بازی"></nav>
+    </div>
+  </header>
+  <main>
+    <div class="intro">
+      <h1>خاموشی چراغ‌ها</h1>
+      <p>همهٔ چراغ‌های صفحه را خاموش کن.</p>
+    </div>
+    <div class="game-layout">
+      <section class="arena" aria-label="صفحهٔ بازی">
+        <div class="stage">
+          <div id="board" class="light-board" dir="ltr"></div>
+        </div>
+        <p id="status" class="status" role="status"></p>
+      </section>
+      <aside class="panel" aria-label="وضعیت و راهنمای بازی">
+        <div class="scores">
+          <div><strong id="moves">۰</strong><span>حرکت</span></div>
+          <div><strong id="measure"></strong><span>چراغ روشن</span></div>
+        </div>
+        <div class="panel-body">
+          <h2>روش بازی</h2>
+          <p>با زدن هر خانه، چراغ خودش و چراغ‌های بالا، پایین، چپ و راستش تغییر می‌کنند.</p>
+          <details>
+            <summary>یک سرنخ</summary>
+            <p>دو بار زدن یک خانه اثرش را خنثی می‌کند. ترتیب زدن خانه‌ها هم نتیجهٔ نهایی را تغییر نمی‌دهد.</p>
+          </details>
+          <div class="controls">
+            <button type="button" id="restart">شروع دوباره</button>
+            <button type="button" id="undo">برگشت</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>
